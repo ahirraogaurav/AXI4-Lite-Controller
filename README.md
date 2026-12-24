@@ -1,5 +1,10 @@
 # AXI4-Lite Controller Design and Verification
-
+![Language](https://img.shields.io/badge/Language-Verilog-blue)
+![Verification](https://img.shields.io/badge/Verification-SystemVerilog-purple)
+![Synthesis](https://img.shields.io/badge/Synthesis-Yosys-orange)
+![Checks](https://img.shields.io/badge/Checks%20Passed-72657-green)
+![Coverage](https://img.shields.io/badge/Selected%20Bin%20Coverage-100%25-green)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 A 32-bit AXI4-Lite master-slave system designed
 using Verilog HDL and verified using SystemVerilog.
 
@@ -33,17 +38,28 @@ RTL synthesis and gate-level simulation.
 - Negative protocol testing
 - RTL synthesis and gate-level simulation
 
-## Architecture
+## System Architecture
 
-Application Interface
-        |
-    AXI Master
-        |
-  AXI4-Lite Channels
-        |
-    AXI Slave
-        |
-  16 x 32-bit Register Bank
+```mermaid
+flowchart TD
+    APP[Application Interface] <--> M[AXI4-Lite Master]
+
+    M -->|AW: Write Address| AW[AW Channel]
+    M -->|W: Write Data| W[W Channel]
+    B[B Channel] -->|Write Response| M
+    M -->|AR: Read Address| AR[AR Channel]
+    R[R Channel] -->|Read Data and Response| M
+
+    AW --> WC[Write Controller]
+    W --> WC
+    WC --> B
+    WC --> REG[16 x 32-bit Register Bank]
+
+    AR --> RC[Read Controller]
+    RC --> REG
+    REG --> R
+    RC --> R
+```
 
 ## AXI Channels
 
@@ -158,6 +174,51 @@ New-Item -ItemType Directory -Force synthesis/reports
 New-Item -ItemType Directory -Force synthesis/netlist
 yosys -l synthesis/reports/synthesis.log -s scripts/synth_axi.ys
 ```
+## Simulation Waveforms
+
+### 1. Register Bank Verification
+
+![Register Bank](docs/screenshots/axi_register_bank_waveform.png)
+
+### 2. Write Data Channel
+
+![Write Data Channel](docs/screenshots/axi_w_channel_waveform.png)
+
+### 3. Write Response Channel
+
+![Write Response Channel](docs/screenshots/axi_b_channel_waveform.png)
+
+### 4. Read Address Channel
+
+![Read Address Channel](docs/screenshots/axi_ar_channel_waveform.png)
+
+### 5. Read Data Channel
+
+![Read Data Channel](docs/screenshots/axi_r_channel_waveform.png)
+
+### 6. AXI Slave Verification
+
+![AXI Slave](docs/screenshots/axi_slave_waveform.png)
+
+### 7. AXI Master Verification
+
+![AXI Master](docs/screenshots/axi_master_waveform.png)
+
+### 8. Complete Master-Slave System
+
+![Complete System](docs/screenshots/axi_top_waveform.png)
+
+### 9. SystemVerilog Protocol Verification
+
+![Protocol Verification](docs/screenshots/axi_verification_waveform.png)
+
+### 10. Negative Protocol Verification
+
+![Negative Verification](docs/screenshots/axi_negative_waveform.png)
+
+### 11. Gate-Level Simulation
+
+![Gate Level Simulation](docs/screenshots/axi_gate_waveform.png)
 
 ## Design Limitations
 
