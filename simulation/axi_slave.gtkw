@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 11:58:32 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_slave.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_slave.gtkw"
+[timestart] 0
+[size] 1920 1153
+[pos] -123 -120
+*-18.897621 2053000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 150
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@22
+axi_slave_tb.araddr[31:0]
+@28
+axi_slave_tb.arprot[2:0]
+axi_slave_tb.arready
+axi_slave_tb.arvalid
+@22
+axi_slave_tb.awaddr[31:0]
+@28
+axi_slave_tb.awprot[2:0]
+axi_slave_tb.awready
+axi_slave_tb.awvalid
+axi_slave_tb.bready
+axi_slave_tb.bresp[1:0]
+axi_slave_tb.bvalid
+axi_slave_tb.clk
+@22
+axi_slave_tb.rdata[31:0]
+@28
+axi_slave_tb.reset
+axi_slave_tb.rready
+axi_slave_tb.rresp[1:0]
+axi_slave_tb.rvalid
+@22
+axi_slave_tb.wdata[31:0]
+@28
+axi_slave_tb.wready
+@22
+axi_slave_tb.wstrb[3:0]
+@28
+axi_slave_tb.wvalid
+[pattern_trace] 1
+[pattern_trace] 0

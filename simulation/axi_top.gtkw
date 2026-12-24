@@ -1,0 +1,41 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 12:04:03 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_top.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_top.gtkw"
+[timestart] 0
+[size] 1920 1153
+[pos] -155 -152
+*-19.442822 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@28
+axi_top_tb.clk
+@22
+axi_top_tb.read_address[31:0]
+@28
+axi_top_tb.read_busy
+@22
+axi_top_tb.read_data[31:0]
+@28
+axi_top_tb.read_done
+axi_top_tb.read_response[1:0]
+axi_top_tb.read_start
+axi_top_tb.reset
+@22
+axi_top_tb.write_address[31:0]
+@28
+axi_top_tb.write_busy
+@22
+axi_top_tb.write_data[31:0]
+@28
+axi_top_tb.write_done
+axi_top_tb.write_response[1:0]
+axi_top_tb.write_start
+@22
+axi_top_tb.write_strobe[3:0]
+[pattern_trace] 1
+[pattern_trace] 0

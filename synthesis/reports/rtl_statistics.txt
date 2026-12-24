@@ -1,0 +1,220 @@
+
+13. Printing statistics.
+
+=== axi_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+      296 wire bits
+       34 public wires
+      296 public wire bits
+       15 ports
+      144 port bits
+        2 submodules
+        1   axi_master
+        1   axi_slave
+
+=== axi_master ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       68 wires
+      463 wire bits
+       36 public wires
+      300 public wire bits
+       34 ports
+      296 port bits
+        2 processes
+       18 cells
+        2   $eq
+        8   $logic_and
+        4   $logic_not
+        2   $logic_or
+        2   $ne
+
+=== axi_slave ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       41 wires
+      305 wire bits
+       41 public wires
+      305 public wire bits
+       21 ports
+      154 port bits
+        8 submodules
+        1   axi_ar_channel
+        1   axi_aw_channel
+        1   axi_b_channel
+        1   axi_r_channel
+        1   axi_read_channel
+        1   axi_register_bank
+        1   axi_w_channel
+        1   axi_write_channel
+
+=== axi_read_channel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        9 wires
+        9 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        3 cells
+        2   $logic_and
+        1   $logic_not
+
+=== axi_write_channel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+       13 wire bits
+        9 public wires
+        9 public wire bits
+        8 ports
+        8 port bits
+        4 cells
+        3   $logic_and
+        1   $logic_not
+
+=== axi_r_channel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+      147 wire bits
+       10 public wires
+       73 public wire bits
+       10 ports
+       73 port bits
+        1 processes
+        7 cells
+        3   $logic_and
+        2   $logic_not
+        2   $mux
+
+=== axi_ar_channel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       18 wires
+      117 wire bits
+       10 public wires
+       76 public wire bits
+       10 ports
+       76 port bits
+        1 processes
+        5 cells
+        3   $logic_and
+        2   $logic_not
+
+=== axi_b_channel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+       19 wire bits
+        8 public wires
+        9 public wire bits
+        8 ports
+        9 port bits
+        1 processes
+        6 cells
+        3   $logic_and
+        2   $logic_not
+        1   $mux
+
+=== axi_w_channel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       18 wires
+      120 wire bits
+       10 public wires
+       78 public wire bits
+       10 ports
+       78 port bits
+        1 processes
+        5 cells
+        3   $logic_and
+        2   $logic_not
+
+=== axi_aw_channel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       18 wires
+      117 wire bits
+       10 public wires
+       76 public wire bits
+       10 ports
+       76 port bits
+        1 processes
+        5 cells
+        3   $logic_and
+        2   $logic_not
+
+=== axi_register_bank ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      138 wires
+     3332 wire bits
+       14 public wires
+      203 public wire bits
+       10 ports
+      137 port bits
+        1 memories
+      512 memory bits
+        1 processes
+       11 cells
+        2   $eq
+        3   $logic_and
+        2   $logic_not
+        2   $lt
+        1   $memrd
+        1   $mux
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       64 axi_top
+       18 axi_master
+        5   axi_ar_channel
+        5   axi_aw_channel
+        6   axi_b_channel
+        7   axi_r_channel
+        3   axi_read_channel
+       11   axi_register_bank
+        5   axi_w_channel
+        4   axi_write_channel
+
+        +----------Count including submodules.
+        | 
+      393 wires
+     4938 wire bits
+      188 public wires
+     1431 public wire bits
+      141 ports
+     1056 port bits
+        1 memories
+      512 memory bits
+        8 processes
+       64 cells
+        4   $eq
+       31   $logic_and
+       18   $logic_not
+        2   $logic_or
+        2   $lt
+        1   $memrd
+        4   $mux
+        2   $ne
+        2 submodules
+        1   axi_master
+        1   axi_slave
+

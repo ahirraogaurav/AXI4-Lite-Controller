@@ -1,0 +1,78 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 12:01:30 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_master.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_master.gtkw"
+[timestart] 0
+[size] 1920 1153
+[pos] -283 -280
+*-15.470482 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@28
+axi_master_tb.read_start
+axi_master_tb.reset
+axi_master_tb.rready
+axi_master_tb.rresp[1:0]
+axi_master_tb.rvalid
+@22
+axi_master_tb.wdata[31:0]
+@28
+axi_master_tb.wready
+@22
+axi_master_tb.write_address[31:0]
+@28
+axi_master_tb.write_busy
+@22
+axi_master_tb.write_data[31:0]
+@28
+axi_master_tb.write_done
+axi_master_tb.write_response[1:0]
+axi_master_tb.write_start
+@22
+axi_master_tb.write_strobe[3:0]
+axi_master_tb.wstrb[3:0]
+@28
+axi_master_tb.wvalid
+@22
+axi_master_tb.araddr[31:0]
+@28
+axi_master_tb.arprot[2:0]
+axi_master_tb.arready
+axi_master_tb.arvalid
+@22
+axi_master_tb.awaddr[31:0]
+@28
+axi_master_tb.awprot[2:0]
+axi_master_tb.awready
+axi_master_tb.awvalid
+axi_master_tb.bready
+axi_master_tb.bresp[1:0]
+axi_master_tb.bvalid
+axi_master_tb.clk
+@22
+axi_master_tb.rdata[31:0]
+axi_master_tb.read_address[31:0]
+@28
+axi_master_tb.read_busy
+@22
+axi_master_tb.read_data[31:0]
+@28
+axi_master_tb.read_done
+axi_master_tb.read_response[1:0]
+axi_master_tb.read_start
+@29
+axi_master_tb.reset
+@28
+axi_master_tb.rready
+axi_master_tb.rresp[1:0]
+axi_master_tb.rvalid
+@22
+axi_master_tb.wdata[31:0]
+@28
+axi_master_tb.wready
+[pattern_trace] 1
+[pattern_trace] 0

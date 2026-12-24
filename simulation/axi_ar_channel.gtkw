@@ -1,0 +1,31 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 11:50:39 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_ar_channel.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_ar_channel.gtkw"
+[timestart] 0
+[size] 1920 1153
+[pos] -59 -56
+*-14.285603 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 250
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@28
+axi_ar_channel_tb.address_consume
+axi_ar_channel_tb.address_pending
+@22
+axi_ar_channel_tb.araddr[31:0]
+@28
+axi_ar_channel_tb.arprot[2:0]
+axi_ar_channel_tb.arready
+axi_ar_channel_tb.arvalid
+axi_ar_channel_tb.clk
+axi_ar_channel_tb.reset
+@22
+axi_ar_channel_tb.stored_address[31:0]
+@28
+axi_ar_channel_tb.stored_protection[2:0]
+[pattern_trace] 1
+[pattern_trace] 0

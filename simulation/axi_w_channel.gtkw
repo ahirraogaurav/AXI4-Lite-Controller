@@ -1,0 +1,31 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 11:44:28 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_w_channel.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_w_channel.gtkw"
+[timestart] 0
+[size] 1920 1153
+[pos] -91 -88
+*-14.243843 47040 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 210
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@28
+axi_w_channel_tb.clk
+axi_w_channel_tb.data_consume
+axi_w_channel_tb.data_pending
+axi_w_channel_tb.reset
+@22
+axi_w_channel_tb.stored_data[31:0]
+axi_w_channel_tb.stored_strobe[3:0]
+axi_w_channel_tb.wdata[31:0]
+@28
+axi_w_channel_tb.wready
+@22
+axi_w_channel_tb.wstrb[3:0]
+@28
+axi_w_channel_tb.wvalid
+[pattern_trace] 1
+[pattern_trace] 0

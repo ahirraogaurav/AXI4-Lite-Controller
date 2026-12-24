@@ -1,0 +1,55 @@
+# ==========================================
+# AXI4-Lite Controller RTL Synthesis
+# ==========================================
+
+# Read RTL source files
+
+read_verilog rtl/axi_register_bank.v
+read_verilog rtl/axi_aw_channel.v
+read_verilog rtl/axi_w_channel.v
+read_verilog rtl/axi_b_channel.v
+read_verilog rtl/axi_ar_channel.v
+read_verilog rtl/axi_r_channel.v
+read_verilog rtl/axi_write_channel.v
+read_verilog rtl/axi_read_channel.v
+read_verilog rtl/axi_slave.v
+read_verilog rtl/axi_master.v
+read_verilog rtl/axi_top.v
+
+# Verify design hierarchy
+
+hierarchy -check -top axi_top
+
+# Generate RTL statistics
+
+tee -o synthesis/reports/rtl_statistics.txt stat
+
+# Perform synthesis and flatten hierarchy
+
+synth -top axi_top -flatten
+
+# Additional optimization
+
+opt_clean
+
+# Check synthesized design
+
+tee -o synthesis/reports/design_check.txt check -assert
+
+# Generate final synthesis statistics
+
+tee -o synthesis/reports/synthesis_statistics.txt stat
+
+# Generate gate-level Verilog netlist
+
+write_verilog -noattr synthesis/netlist/axi_top_synth.v
+
+# Generate JSON netlist
+
+write_json synthesis/netlist/axi_top_synth.json
+
+# Generate synthesis schematic description
+
+show -format dot -prefix synthesis/reports/axi_top_schematic axi_top
+
+# Synthesis completed

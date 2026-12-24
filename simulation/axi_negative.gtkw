@@ -1,0 +1,51 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 13:33:16 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_negative.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_negative.gtkw"
+[timestart] 0
+[size] 1920 1153
+[pos] -192 -189
+*-15.826268 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 180
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@22
+axi_negative_tb.araddr[31:0]
+@28
+axi_negative_tb.arprot[2:0]
+axi_negative_tb.arready
+axi_negative_tb.arvalid
+@22
+axi_negative_tb.awaddr[31:0]
+@28
+axi_negative_tb.awprot[2:0]
+axi_negative_tb.awready
+axi_negative_tb.awvalid
+axi_negative_tb.bready
+axi_negative_tb.bresp[1:0]
+axi_negative_tb.bvalid
+axi_negative_tb.clk
+@420
+axi_negative_tb.failed
+axi_negative_tb.passed
+axi_negative_tb.previous_errors
+@22
+axi_negative_tb.rdata[31:0]
+@28
+axi_negative_tb.reset
+axi_negative_tb.rready
+axi_negative_tb.rresp[1:0]
+axi_negative_tb.rvalid
+@22
+axi_negative_tb.wdata[31:0]
+@28
+axi_negative_tb.wready
+@22
+axi_negative_tb.wstrb[3:0]
+@28
+axi_negative_tb.wvalid
+[pattern_trace] 1
+[pattern_trace] 0

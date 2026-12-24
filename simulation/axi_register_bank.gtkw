@@ -1,0 +1,32 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 11:38:26 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_register_bank.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_register_bank.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] 862 71
+*0.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 156
+@28
+axi_register_bank_tb.clk
+@22
+axi_register_bank_tb.read_address[31:0]
+axi_register_bank_tb.read_data[31:0]
+@28
+axi_register_bank_tb.read_error
+axi_register_bank_tb.reset
+@22
+axi_register_bank_tb.write_address[31:0]
+axi_register_bank_tb.write_data[31:0]
+@28
+axi_register_bank_tb.write_enable
+axi_register_bank_tb.write_error
+@22
+axi_register_bank_tb.write_strobe[3:0]
+[pattern_trace] 1
+[pattern_trace] 0

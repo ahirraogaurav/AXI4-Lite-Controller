@@ -1,0 +1,51 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Thu Dec 24 12:08:49 2026
+[*]
+[dumpfile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\simulation\axi_verification.vcd"
+[savefile] "C:\Users\gaura\Documents\project\AXI4-Lite-Controller\simulation\axi_verification.gtkw"
+[timestart] 0
+[size] 1920 1153
+[pos] -59 -56
+*-18.897621 1037000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 280
+[signals_width] 150
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@22
+axi_verification_tb.araddr[31:0]
+@28
+axi_verification_tb.arprot[2:0]
+axi_verification_tb.arready
+axi_verification_tb.arvalid
+@22
+axi_verification_tb.awaddr[31:0]
+@28
+axi_verification_tb.awprot[2:0]
+axi_verification_tb.awready
+axi_verification_tb.awvalid
+axi_verification_tb.bready
+axi_verification_tb.bresp[1:0]
+axi_verification_tb.bvalid
+axi_verification_tb.clk
+@420
+axi_verification_tb.failed
+axi_verification_tb.i
+axi_verification_tb.passed
+@22
+axi_verification_tb.rdata[31:0]
+@28
+axi_verification_tb.reset
+axi_verification_tb.rready
+axi_verification_tb.rresp[1:0]
+axi_verification_tb.rvalid
+@22
+axi_verification_tb.wdata[31:0]
+@28
+axi_verification_tb.wready
+@22
+axi_verification_tb.wstrb[3:0]
+@28
+axi_verification_tb.wvalid
+[pattern_trace] 1
+[pattern_trace] 0

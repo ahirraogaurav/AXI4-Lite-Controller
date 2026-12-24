@@ -1,0 +1,25 @@
+# Simulation files
+*.vvp
+*.vcd
+*.fst
+*.log
+
+# Generated synthesis netlists
+synthesis/netlist/*.v
+synthesis/netlist/*.json
+
+# Large generated schematics
+synthesis/reports/*.dot
+synthesis/reports/*.svg
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# IDE settings
+.vscode/
+
+# Operating system files
+Thumbs.db
+.DS_Store
